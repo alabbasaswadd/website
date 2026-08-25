@@ -1,0 +1,248 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>موقعي الشخصي</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7ff;
+            color: #222;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6c63ff, #8f86ff);
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #6c63ff;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            color: #6c63ff;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill {
+            background: #f0efff;
+            padding: 18px;
+            text-align: center;
+            border-radius: 15px;
+            font-weight: bold;
+        }
+
+        .food {
+            background: #fff4e6;
+            padding: 18px;
+            text-align: center;
+            border-radius: 15px;
+            font-weight: bold;
+        }
+
+        .phone {
+            background: #f0efff;
+            padding: 12px 20px;
+            border-radius: 15px;
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: #6c63ff;
+        }
+
+        button {
+            border: none;
+            background: #6c63ff;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #5148e8;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #6c63ff;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>مرحباً، أنا أحمد 👋</h1>
+        <p>أتعلم، أبدع، وأبني مستقبلي باستخدام التكنولوجيا 🚀</p>
+    </header>
+
+    <nav>
+        <a href="#about">من أنا</a>
+        <a href="#skills">مهاراتي</a>
+        <a href="#food">أكلاتي المفضلة</a>
+        <a href="#goals">أهدافي</a>
+    </nav>
+
+    <!-- من أنا -->
+    <section id="about">
+        <div class="card">
+            <h2>من أنا؟</h2>
+
+            <p>
+                أنا طالب أحب التكنولوجيا والتصميم والبرمجة.
+                أستمتع بتعلم أشياء جديدة وتجربة أفكار مختلفة.
+                هذا الموقع هو أول خطوة لي في عالم تطوير المواقع.
+            </p>
+
+            <p class="phone">
+                📱 رقم الهاتف: 0995685471
+            </p>
+        </div>
+    </section>
+
+    <!-- المهارات -->
+    <section id="skills">
+        <div class="card">
+            <h2>مهاراتي ⭐</h2>
+
+            <div class="skills">
+                <div class="skill">💻 البرمجة</div>
+                <div class="skill">🎨 التصميم</div>
+                <div class="skill">🤖 الذكاء الاصطناعي</div>
+                <div class="skill">🌐 تطوير المواقع</div>
+                <div class="skill">⚽ كرة القدم</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الأكلات المفضلة -->
+    <section id="food">
+        <div class="card">
+            <h2>أكلاتي المفضلة 🍽️</h2>
+
+            <div class="skills">
+                <div class="food">🍚 الرز</div>
+                <div class="food">🍲 الملوخية</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الأهداف -->
+    <section id="goals">
+        <div class="card">
+            <h2>أهدافي 🚀</h2>
+
+            <p>
+                أريد أن أتعلم تطوير المواقع بشكل احترافي،
+                وأن أصنع مشاريع خاصة بي،
+                وربما أطور في المستقبل تطبيقاً أو شركة تقنية.
+            </p>
+
+            <button onclick="showMessage()">
+                اضغط هنا ✨
+            </button>
+
+            <p id="message"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>صُنع بشغف ❤️ بواسطة أحمد</p>
+        <p>© 2026 My Personal Website</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").textContent =
+                "لا تتوقف عن التعلم... مستقبلك يبدأ من فكرة صغيرة! 🚀";
+        }
+    </script>
+
+</body>
+</html>
+```
